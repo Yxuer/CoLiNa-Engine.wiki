@@ -38,8 +38,10 @@ As for the `.cpp` file, it should look as it follows:
 #include "../GameManager.h"
 
 MyActionClass::MyActionClass() : Action(){
-    /*For each parameter that your action will take, put that parameter in the list of parameters structure as it
-      follows. Note that the given name must be exactly the one to be specified in the XML*/
+    /*For each parameter that your action will take, 
+    * put that parameter in the list of parameters structure as it
+    * follows. Note that the given name must be 
+    * exactly the one to be specified in the XML*/
     listOfParameterNames.emplace_back("parameter1");
     listOfParameterNames.emplace_back("parameter2");
     /* ... */
